@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בין בבל לירושלים: השפעות מסופוטמיות על היהדות</title>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&family=Frank+Ruhl+Libre:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --clay-bg: #f4ece1;
+            --bronze: #a67c52;
+            --deep-blue: #1a3a5f;
+            --text-color: #2c2c2c;
+            --accent: #d4af37;
+        }
+
+        body {
+            font-family: 'Assistant', sans-serif;
+            background-color: var(--clay-bg);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(26, 58, 95, 0.9), rgba(26, 58, 95, 0.9)), 
+                        url('https://images.unsplash.com/photo-1605101101291-56c1d047b1f1?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 5px solid var(--accent);
+        }
+
+        h1 {
+            font-family: 'Frank Ruhl Libre', serif;
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-top: 1rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            padding: 1rem 1.5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--deep-blue);
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            color: var(--bronze);
+        }
+
+        nav button.active {
+            border-bottom: 3px solid var(--bronze);
+            color: var(--bronze);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        section {
+            display: none;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: var(--deep-blue);
+            border-right: 5px solid var(--bronze);
+            padding-right: 15px;
+            font-family: 'Frank Ruhl Libre', serif;
+        }
+
+        .comparison-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .card {
+            background: #fdfbf7;
+            padding: 1.5rem;
+            border: 1px solid #e0d5c1;
+            border-radius: 5px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--bronze);
+        }
+
+        .scientific-note {
+            font-style: italic;
+            background: #eef4f8;
+            padding: 1rem;
+            border-right: 4px solid var(--deep-blue);
+            margin: 1.5rem 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .comparison-box { grid-template-columns: 1fr; }
+            h1 { font-size: 2rem; }
+            nav { overflow-x: auto; white-space: nowrap; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>בין בבל לירושלים</h1>
+    <div class="subtitle">הערכים המשותפים והשורשים המסופוטמיים של ספרות המקרא</div>
+</header>
+
+<nav>
+    <button onclick="showSection('intro')" id="btn-intro" class="active">מבוא</button>
+    <button onclick="showSection('sargon')" id="btn-sargon">סרגון ומשה</button>
+    <button onclick="showSection('hammurabi')" id="btn-hammurabi">חוקי חמורבי</button>
+    <button onclick="showSection('values')" id="btn-values">מוסר וצדק</button>
+</nav>
+
+<main id="content">
+    
+    <section id="intro" class="active">
+        <h2>הקשר התרבותי במזרח הקדום</h2>
+        <p>במשך עשרות שנים, מחקר המזרח הקדום חושף כי עם ישראל לא צמח בוואקום תרבותי. ארץ כנען ישבה בצומת דרכים בין האימפריות הגדולות של מסופוטמיה (אשור ובבל) לבין מצרים.</p>
+        <p>התפיסה המדעית המודרנית רואה במקרא חלק מרצף ספרותי ומשפטי אזורי. ערכים הנחשבים "יהודיים" מובהקים – כמו צדק חברתי, הגנה על החלש וחוק וסדר – מבוססים על יסודות שהונחו אלפי שנים קודם לכן במסופוטמיה.</p>
+        <div class="scientific-note">
+            "התנ"ך הוא יצירה מהפכנית, אך המהפכה התרחשה בתוך שפה ומושגים שהיו קיימים כבר באכדית, בשומרית ובאוגריתית."
+        </div>
+    </section>
+
+    <section id="sargon">
+        <h2>מיתוס הלידה: סרגון מאכד ומשה רבנו</h2>
+        <p>אחד הדמיונות המרתקים ביותר נמצא בסיפור הולדתו של משה (ספר שמות), המזכיר בצורה כמעט זהה את "אגדת לידת סרגון", מלך אכד שחי במאה ה-23 לפנה"ס.</p>
+        
+        <div class="comparison-box">
+            <div class="card">
+                <h3>סרגון מאכד</h3>
+                <p>"אמי הכוהנת הרתה, בסתר ילדה אותי. היא הניחה אותי בתיבת גומא, בחמר סתמה את פתחה. היא השליכה אותי ליאור..."</p>
+            </div>
+            <div class="card">
+                <h3>משה רבנו</h3>
+                <p>"ותיקח לו תיבת גומא ותחמרה בחמר ובזפת, ותשם בה את הילד, ותשם בסוף על שפת היאור..." (שמות ב')</p>
+            </div>
+        </div>
+        
+        <p><strong>המשמעות המדעית:</strong> דגם "הגיבור הניצל מהמים" היה מוטיב ספרותי מקובל במזרח הקדום לביסוס לגיטימציה של מנהיג. התנ"ך משתמש במוטיב זה כדי להציג את משה כדמות בעלת שיעור קומה מלוכני-היסטורי.</p>
+    </section>
+
+    <section id="hammurabi">
+        <h2>חוקי חמורבי ומשפטי התורה</h2>
+        <p>קודקס החוקים של חמורבי (מלך בבל, המאה ה-18 לפנה"ס) הוא מהחשובים שנתגלו. הדמיון בינו לבין "ספר הברית" שבספר שמות הוא מבני ותוכני כאחד.</p>
+        
+        <div class="card">
+            <h3>עיקרון הלקס טליוניס (מידה כנגד מידה)</h3>
+            <p>חמורבי קבע: "אם איש סימא עין איש, את עינו יסמאו".</p>
+            <p>התורה קובעת: "עין תחת עין, שן תחת שן... כאשר יתן מום באדם כן יינתן בו" (ויקרא כ"ד).</p>
+        </div>
+
+        <h3>חוק השור שנגח</h3>
+        <p>גם חמורבי וגם התורה דנים במקרה ספציפי שבו שור נוגח אדם. בשני המקורות ההבחנה היא זהה: האם השור היה "נגחן מאתמול שלשום" והבעלים הוזהר, או שזהו מקרה ראשון.</p>
+        
+        <div class="scientific-note">
+            החידוש המקראי לעומת חמורבי: בעוד שאצל חמורבי החוק הוא צו המלך, ביהדות החוק הופך לצו אלוהי, מה שמעלה את המוסר המשפטי לדרגת קדושה.
+        </div>
+    </section>
+
+    <section id="values">
+        <h2>ערכי צדק ומוסר</h2>
+        <p>מעבר לחוקים היבשים, התפיסה המסופוטמית הנחילה ליהדות את הבסיס למחויבות החברתית.</p>
+        <ul>
+            <li><strong>הגנה על אלמנה ויתום:</strong> כבר בכתובים שומריים (כמו חוקי אור-נמו), המלך מתגאה בכך שהוא מגן על החלש מפני החזק. ערך זה הפך לאבן יסוד בנבואת ישראל.</li>
+            <li><strong>שבת ומחזוריות:</strong> המושג "שפתו" (Shappatu) בבבל ציין ימים מסוימים בחודש של מנוחה או הימנעות מפעולה, אם כי ביהדות הוא עבר טרנספורמציה ליום מנוחה שבועי קבוע.</li>
+            <li><strong>מוסר המלוכה:</strong> המלך במסופוטמיה נתפס כ"רועה" של עמו – דימוי שעבר ישירות לדוד המלך ולתיאור הקשר בין אלוהים לעמו.</li>
+        </ul>
+        <p><strong>סיכום:</strong> היהדות לא המציאה את הצדק, אך היא נתנה לו משמעות תיאולוגית חדשה. על בסיס התרבות המפוארת של בבל ואכד, נבנתה הקומה השנייה שהיא המוסר הנביאי וההלכה היהודית.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© מוצג למטרות חינוכיות | מבוסס על מחקרי המזרח הקדום והאשורולוגיה</p>
+</footer>
+
+<script>
+    function showSection(sectionId) {
+        // הסתרת כל הסקשנים
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => {
+            section.classList.remove('active');
+        });
+
+        // הסרת מחלקת active מכל הכפתורים
+        const buttons = document.querySelectorAll('nav button');
+        buttons.forEach(button => {
+            button.classList.remove('active');
+        });
+
+        // הצגת הסקשן הנבחר
+        document.getElementById(sectionId).classList.add('active');
+        
+        // סימון הכפתור הפעיל
+        document.getElementById('btn-' + sectionId).classList.add('active');
+
+        // גלילה חלקה לראש העמוד בנייד
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
